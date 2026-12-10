@@ -1,6 +1,6 @@
 # Olá! Eu sou Gustavo Leite Bringel 👋
 
-Estudante de **Ciência da Computação na UFT** (previsão de formatura em 2027) e Técnico em Informática pelo **IFTO**, com atuação em desenvolvimento **Back-end**, liderança técnica em projetos web, suporte de TI e redes — e interesse especial em **desenvolvimento de jogos**.
+Estudante de **Ciência da Computação na UFT** (previsão de formatura em 2027) e Técnico em Informática pelo **IFTO**, com atuação em desenvolvimento **Back-end**, liderança técnica em projetos web, suporte de TI e redes.
 
 - 💼 Atualmente: **Estagiário de TI (SDTI) no INSS** (manutenção, redes e apoio à organização de demandas de TI)
 - 🏆 Conquista recente: **1º lugar no Startup-SE** (UFT + SEBRAE Tocantins) com o **Aluma**
